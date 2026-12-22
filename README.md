@@ -8,6 +8,8 @@ Instructors:
 - Antonio Vetrò
 - Riccardo Coppola
 
+**Update**: instructions for the [Teaser Video](TeaserVideo.md)
+
 ## The Mountain Hut project
 
 Goal of the project is to develop a software system capable of supporting the activities of a mountain hut.
